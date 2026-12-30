@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cuotora-ar/cuotora-argentina",
+  "title": "Cuotora Argentina — Loans, UVA Mortgages, PyMEs & BCRA",
+  "description": "Live Argentine bank loans, UVA mortgages, PyME (10.5% VAT), debt consolidation & BCRA MCP server.",
+  "version": "1.1.0",
+  "websiteUrl": "https://cuotora.com",
+  "repository": {
+    "url": "https://github.com/cuotora-ar/cuotora-tasas-argentina-api",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.cuotora.com/mcp"
+    }
+  ]
+}

@@ -76,14 +76,17 @@ Cuotora expone descubrimiento estándar para asistentes generativos, agentes fin
 |---|---|
 | **OpenAPI 3.1.0 Spec** | `https://api.cuotora.com/openapi.json` |
 | **Manifiesto MCP** | `https://api.cuotora.com/.well-known/mcp.json` |
+| **MCP Server Card (`v1.1.0`)** | `https://api.cuotora.com/.well-known/mcp/server-card.json` |
 | **Endpoint MCP (Streamable HTTP JSON-RPC 2.0)** | `POST https://api.cuotora.com/mcp` |
 | **Índice estructurado para LLMs (`llms.txt`)** | [`https://cuotora.com/llms.txt`](https://cuotora.com/llms.txt) |
 | **Corpus financiero completo (`llms-full.txt`)** | [`https://cuotora.com/llms-full.txt`](https://cuotora.com/llms-full.txt) |
 
-### Herramientas disponibles en `POST https://api.cuotora.com/mcp`:
-1. `cotizar_prestamo_argentina`: simula cuota mensual real y CFT entre los 39 bancos para consumo, hipotecario UVA, prendario o PyME.
+### Herramientas disponibles en `POST https://api.cuotora.com/mcp` (`v1.1.0` — `5` tools):
+1. `cotizar_prestamo_argentina`: simula cuota mensual real y CFT entre los 39 bancos para consumo, hipotecario UVA, prendario o PyME (IVA 10,5%).
 2. `listar_entidades_y_tasas_argentina`: consulta requisitos de edad, monotributo, jubilados, Situación BCRA máxima y tasas vigentes.
-3. `indicadores_bcra_hoy`: obtiene el último valor publicado de la **UVA** (`$2.224,45` al `02/12/2026`) y variables monetarias del BCRA.
+3. `indicadores_bcra_hoy`: obtiene el último valor publicado de la **UVA**, CER, BADLAR, TAMAR e inflación IPC del BCRA.
+4. `ultimas_noticias_bancarias_argentina`: radar automático 24/7 de novedades, promos limitadas y actualizaciones UVA/BCRA.
+5. `simular_consolidacion_deuda_argentina`: calcula cuánto se ahorra al unificar deudas de tarjetas, préstamos caros o descubiertos PyME.
 
 ---
 
